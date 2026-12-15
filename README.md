@@ -29,16 +29,6 @@
 > Computer Engineering student interested in cybersecurity,
 > AI security, and secure systems.
 
-## ◈ FOCUS AREAS
-
-| Domain | Focus |
-| :--- | :--- |
-| `01` | Digital Forensics |
-| `02` | Offensive Security |
-| `03` | AI Security |
-| `04` | Network and System Security |
-| `05` | Capture The Flag |
-| `06` | Cloud Security |
 
 ## ◈ ARSENAL
 
