@@ -1,67 +1,60 @@
-# JIRAPHAT-J // Hi, I'm Jiraphat (Ji)
 
-### 💻 Computer Engineering @ KMUTT
+<h1 align="center">JIRAPHAT-J</h1>
 
-> *Computer Engineering student interested in cybersecurity, AI security, and secure systems.*
+<p align="center">
+  <b>Computer Engineering @ KMUTT</b>
+  <br>
+  Cybersecurity · AI Security · Secure Systems
+</p>
+
+<p align="center">
+  <img
+    src="./assets/forbidden-protocol.svg"
+    width="100%"
+    alt="Forbidden Protocol — Unknown Entity Detected"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=9D7BFF&center=true&vCenter=true&width=650&height=50&lines=Unknown+entity+detected...;Retrieving+sealed+attributes...;Classification+failed.;Something+has+awakened."
+    alt="System Detection Log"
+  />
+</p>
 
 ---
 
-## Focus Areas
-- Forensics
-- Offensive Security 
-- AI Security
-- Network and System Security
-- Capture The Flag
-- Cloud Security
+## ◈ SYSTEM PROFILE
+
+> Computer Engineering student interested in cybersecurity,
+> AI security, and secure systems.
+
+## ◈ FOCUS AREAS
+
+| Domain | Focus |
+| :--- | :--- |
+| `01` | Digital Forensics |
+| `02` | Offensive Security |
+| `03` | AI Security |
+| `04` | Network and System Security |
+| `05` | Capture The Flag |
+| `06` | Cloud Security |
+
+## ◈ ARSENAL
 
 <p>
   <img
     src="https://skillicons.dev/icons?i=linux"
-    alt="linux"
+    alt="Linux"
   />
 </p>
 
-> *Build. Break. Learn. Repeat.*
-<!-- ASCII Portrait -->
-<div align="center">
-<pre align="center">
-#%%@@@@@@@@@@@%%#
-#%@@@@@@@@@@@@@@@@@@@@@%
-#%@@@@@@@@@@@@@@@@@@@@@@@@@@%#
-#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%
-%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%
-%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%
-%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#
-#@@@@@@@%@@@@%%#*#%@@%%%%#*#@@@@@@@@@@@@
-@@@@@@@%@@@%#*==+##**#*+=+*#%%#%@@@@@@@
-#@@@@@%#@@%*+=--+*=++=---==+*#*#%@@@@@%
-%@@@%**%#=---::==-=-::::---=+++#%@@@@#
-%@@#=-=----------::::::--=====+*@@@%
-%%=::::::-----::::::-----------*%#
-:...:-=+*+-:::..::--***==--::=#
--==....:--++=::....::::=+=---:::
--=:... ......................::
---:....     ......:::........::
---:. .     ...:..:::........:--
---:     ..:-=****+=-:.....:=-
- -*=:..-*####*++**#%%*-::=*=
- -+%*--#*==------===+%*-*%*-
- -*@@%##=::--====--:=##%@*---
- --:.=%@@@*=+*%@@#*=*@@@%+-...:-
- :.:::--=#%@%###%%##%@%#+===-.. .--
--..:==------=+*#####**=----=++:. .:---
--:. ..==-::::::::-------------=-.   ...:---
---:.     .:.....::::::::---------:.
-</pre>
-</div>
+---
 
-<!-- Animated Matrix/Terminal Header -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=2ECC71&center=true&vCenter=true&width=750&height=50&lines=I+Am+The+Root...;;Scanning+The+Network...;;Compiling+My+Last+Braincell...;;Permission+Denied."
-    alt="Typing SVG"
-  />
+  <i>Build. Break. Learn. Repeat.</i>
+</p>
+
+<p align="center">
+  <sub>◈ END OF SYSTEM TRANSMISSION ◈</sub>
 </p>
