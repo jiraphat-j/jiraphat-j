@@ -4,7 +4,7 @@
 <p align="center">
   <b>Computer Engineering @ KMUTT</b>
   <br>
-  Cybersecurity · AI Security · Secure Systems
+  Cybersecurity · AI Security
 </p>
 
 <p align="center">
