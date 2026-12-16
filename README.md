@@ -1,11 +1,8 @@
 
 <h1 align="center">JIRAPHAT-J</h1>
 
-<p align="center">
-  <b>Computer Engineering @ KMUTT</b>
-  <br>
-  E-Rank
-</p>
+<h1 align="center">E-Rank</h1>
+
 
 <p align="center">
   <img
