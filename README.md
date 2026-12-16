@@ -9,7 +9,7 @@
 
 <p align="center">
   <img
-    src="./forbidden-protocol.svg"
+    src="./detect_me.svg"
     width="100%"
     alt="Forbidden Protocol — Unknown Entity Detected"
   />
