@@ -14,9 +14,4 @@
     alt="Forbidden Protocol — Unknown Entity Detected"
   />
 </p>
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=linux"
-    alt="Linux"
-  />
-</p>
+
