@@ -1,6 +1,4 @@
 
-<h1 align="center">JIRAPHAT-J</h1>
-
 <h1 align="center">E-Rank</h1>
 
 
